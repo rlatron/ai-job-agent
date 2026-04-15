@@ -1,0 +1,109 @@
+{
+  "personal_info": {
+    "name": "Romain Latron",
+    "title": "Full Stack Engineer",
+    "location": "Remote (based in Valencia, Spain)",
+    "email": "romlatron@gmail.com",
+    "phone": "+34 681 21 60 83",
+    "linkedin": "romain-latron-04061b170",
+    "github": "rlatron"
+  },
+  "summary": "Full Stack Engineer with experience in building scalable web applications and data-driven systems across consulting and AI environments. Skilled in Java, Python, and modern front-end frameworks, with hands-on experience in microservices architecture, data pipelines, and NLP applications.",
+  "skills": {
+    "languages": ["Java", "Python", "TypeScript", "SQL"],
+    "frameworks": ["Spring Boot", "Vue.js 3", "Django", "Angular"],
+    "databases": ["Oracle", "PostgreSQL", "MongoDB"],
+    "data_ai": ["NLP", "SpaCy", "Gensim", "Web Scraping"],
+    "architecture": ["Microservices", "REST APIs"],
+    "devops": ["Docker", "Kubernetes", "Jenkins", "Airflow", "Git"],
+    "methodologies": ["Agile (SAFe)"]
+  },
+  "experience": [
+    {
+      "company": "NarrativaAI",
+      "role": "Full Stack Engineer",
+      "location": "Spain (Remote)",
+      "start_date": "2024-10",
+      "end_date": "2025-12",
+      "technologies": ["Java", "Python", "Vue.js 3", "Airflow"],
+      "achievements": [
+        "Designed and developed full stack features (Vue.js 3, Java, Python) implementing core business logic for applications in media and life sciences",
+        "Built backend services in Java and Python supporting AI-driven content generation systems",
+        "Developed and maintained data pipelines using Python and Apache Airflow for web scraping and structured data collection"
+      ]
+    },
+    {
+      "company": "Capgemini",
+      "role": "Software Engineer",
+      "location": "Spain (Valencia, Murcia)",
+      "start_date": "2021-10",
+      "end_date": "2023-12",
+      "technologies": ["Java", "Spring Boot", "Python", "Django"],
+      "achievements": [
+        "Developed and maintained microservices using Java (Spring Boot) in a distributed architecture",
+        "Built and consumed REST APIs across multiple services and repositories",
+        "Contributed to applications for a French public sector client",
+        "Worked in Agile environment (SAFe), participating in team ceremonies and delivery cycles",
+        "Developed Python/Django scripts for internal tooling and operational tasks"
+      ]
+    },
+    {
+      "company": "Sword Group",
+      "role": "Software Engineer",
+      "location": "France (Paris)",
+      "start_date": "2019-09",
+      "end_date": "2020-10",
+      "technologies": ["ASP.NET", "SQL", "Oracle"],
+      "achievements": [
+        "Developed full-stack features (ASP.NET, SQL/Oracle) for a web platform focused on intellectual property protection",
+        "Resolved production issues and implemented enhancements based on client tickets",
+        "Worked with bug tracking tools and contributed to platform maintenance and evolution"
+      ]
+    },
+    {
+      "company": "Sword Group",
+      "role": "Machine Learning / NLP Project",
+      "location": "France (Lyon)",
+      "start_date": "2019-02",
+      "end_date": "2019-08",
+      "technologies": ["Python", "SpaCy", "Gensim"],
+      "achievements": [
+        "Built an NLP model specialized in oncology using Python",
+        "Trained word embeddings using SpaCy and Gensim on domain-specific datasets",
+        "Worked with medical data provided by a cancer research center"
+      ]
+    },
+    {
+      "company": "Boot Start",
+      "role": "Software Engineering Intern",
+      "location": "France (Lyon)",
+      "start_date": "2017-06",
+      "end_date": "2017-09",
+      "technologies": ["Java", "AngularJS"],
+      "achievements": [
+        "Developed an internal data sorting application using Java and AngularJS",
+        "Contributed to R&D activities in a startup environment"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Engineering Degree in Computer Science",
+      "institution": "INSA Lyon",
+      "location": "France (Lyon)",
+      "start_date": "2014",
+      "end_date": "2019",
+      "details": [
+        "Preparatory Cycle (2014–2016), all classes in English",
+        "Academic exchange of 1 year in Argentina (UTN Córdoba, ITBA Buenos Aires)"
+      ]
+    }
+  ],
+  "languages": [
+    { "language": "French", "level": "Native" },
+    { "language": "English", "level": "Fluent" },
+    { "language": "Spanish", "level": "Bilingual" },
+    { "language": "Portuguese", "level": "Fluent" },
+    { "language": "Italian", "level": "Conversational" }
+  ]
+}
